@@ -11,7 +11,9 @@ import SwiftUI
 struct CleanArchitectureDemoApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            let di = ProductsDIContainer()
+            di.makeProductsListView()
+            
         }
     }
 }

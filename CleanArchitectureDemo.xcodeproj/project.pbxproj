@@ -35,16 +35,6 @@
 			path = CleanArchitectureDemo;
 			sourceTree = "<group>";
 		};
-		99C215AC2ED22CFF00F9947C /* CleanArchitectureDemoTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = CleanArchitectureDemoTests;
-			sourceTree = "<group>";
-		};
-		99C215B62ED22CFF00F9947C /* CleanArchitectureDemoUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = CleanArchitectureDemoUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,8 +66,6 @@
 			isa = PBXGroup;
 			children = (
 				99C2159E2ED22CFC00F9947C /* CleanArchitectureDemo */,
-				99C215AC2ED22CFF00F9947C /* CleanArchitectureDemoTests */,
-				99C215B62ED22CFF00F9947C /* CleanArchitectureDemoUITests */,
 				99C2159D2ED22CFC00F9947C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,9 +118,6 @@
 			dependencies = (
 				99C215AB2ED22CFF00F9947C /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				99C215AC2ED22CFF00F9947C /* CleanArchitectureDemoTests */,
-			);
 			name = CleanArchitectureDemoTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +137,6 @@
 			);
 			dependencies = (
 				99C215B52ED22CFF00F9947C /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				99C215B62ED22CFF00F9947C /* CleanArchitectureDemoUITests */,
 			);
 			name = CleanArchitectureDemoUITests;
 			packageProductDependencies = (
